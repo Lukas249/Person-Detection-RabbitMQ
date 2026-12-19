@@ -1,1 +1,1 @@
-# Person-Detection-RabbitMQ
+# zaawansowane-programowanie
